@@ -195,24 +195,6 @@ predictor.train_models()
 results = predictor.evaluate_models()
 ```
 
-## 📁 Project Structure
-
-```
-titanic-survival-prediction/
-│
-├── titanic_survival_model.py      # Main model script
-├── README.md                       # This file
-├── requirements.txt                # Python dependencies
-│
-├── data/
-│   └── Titanic-Dataset__1_.csv    # Dataset
-│
-└── outputs/
-    ├── model_evaluation_results.csv
-    ├── model_comparison.png
-    └── confusion_matrix_best_model.png
-```
-
 ## 🔍 Key Findings
 
 ### Survival Factors
